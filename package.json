@@ -1,0 +1,39 @@
+{
+  "name": "posthog-impact-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run fetch-data && npm run calculate-impact && next build",
+    "start": "next start",
+    "test": "vitest run",
+    "lint": "next lint",
+    "fetch-data": "tsx scripts/fetch-github-data.ts",
+    "calculate-impact": "tsx scripts/calculate-impact.ts",
+    "prepare-data": "npm run fetch-data && npm run calculate-impact"
+  },
+  "dependencies": {
+    "lucide-react": "^0.577.0",
+    "next": "14.2.35",
+    "react": "^18",
+    "react-dom": "^18",
+    "recharts": "^3.8.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
+    "jsdom": "^29.0.0",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5",
+    "vitest": "^4.1.0"
+  }
+}
